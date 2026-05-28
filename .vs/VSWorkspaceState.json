@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\admin",
+    "\\admin\\public",
+    "\\client",
+    "\\client\\public",
+    "\\server",
+    "\\server\\config",
+    "\\server\\controllers",
+    "\\server\\middleware",
+    "\\server\\models"
+  ],
+  "SelectedNode": "\\admin\\index.html",
+  "PreviewInSolutionExplorer": false
+}
